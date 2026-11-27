@@ -22,8 +22,8 @@ body {
   box-sizing: border-box;
 }
 .wrapper {
-  width: 60%;
-  max-height: 1080px;
+  width: 60vw;
+  max-height: 80vh;
   margin-left: auto;
   margin-right: auto;
 }
@@ -35,8 +35,8 @@ body {
 .wrapper {
   display: grid;
   grid-template-columns: 1fr 1fr 2fr 1fr;
-  gap: 10px;
-  grid-template-rows: 1fr 3fr 1fr;
+  gap: 5px;
+  grid-template-rows: 20vh 60vh 17vh;
 }
 
 .header {
@@ -82,6 +82,6 @@ body {
   grid-column: 1 / 5;
   grid-row: 1 / 4;
   display: flex;
-
   justify-content: center;
 }
+
